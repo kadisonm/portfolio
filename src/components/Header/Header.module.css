@@ -1,0 +1,5 @@
+.root {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  background-color: var(--accent);
+}
