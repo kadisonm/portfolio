@@ -60,6 +60,9 @@
 
 
   /* Global */
+  --content-max: 80rem;
+  --gutter: var(--gap-md);
+
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
@@ -85,6 +88,12 @@
 body {
   margin: 0;
 }
+
+.container {
+  max-width: 1280px;
+  padding: 32px 0px;
+}
+
 
 h1,
 h2 {
